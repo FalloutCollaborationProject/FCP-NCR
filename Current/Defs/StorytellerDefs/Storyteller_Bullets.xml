@@ -17,6 +17,7 @@
             <damageAmountBase>24</damageAmountBase>
             <stoppingPower>6</stoppingPower>
             <speed>78</speed>
+            <armorPenetrationBase>1.4</armorPenetrationBase>
         </projectile>
     </ThingDef>
 

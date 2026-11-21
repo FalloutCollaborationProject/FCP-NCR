@@ -1224,7 +1224,7 @@
 
 	<ThingDef ParentName="FCP_Apparel_Base">
 		<defName>FCP_Apparel_NCR_Ranger_Veteran_Armor</defName>
-		<description>A combat vest composed of the chestplate of a combat armour. It�s often worn by the rangers and offers formidable protection. Its biggest drawback is that it only covers the torso, leaving the appendages unprotected.</description>
+		<description>A combat vest composed of the chestplate of a combat armor. It's often worn by the rangers and offers formidable protection. Its biggest drawback is that it only covers the torso, leaving the appendages unprotected.</description>
 		<label>NCR Veteran Ranger Armor</label>
 		<graphicData>
 			<texPath>Apparel/NCR_Rangers/NCR_Veteran_Rangers/NCR_Veteran_Ranger_Armor/FCP_NCR_Ranger_Combat_Vest</texPath>
@@ -1237,9 +1237,9 @@
 			<MaxHitPoints>275</MaxHitPoints>
 			<WorkToMake>9200</WorkToMake>
 			<Mass>4.0</Mass>
-			<ArmorRating_Sharp>1.95</ArmorRating_Sharp>
-			<ArmorRating_Blunt>1.75</ArmorRating_Blunt>
-			<ArmorRating_Heat>1.35</ArmorRating_Heat>
+			<ArmorRating_Sharp>1.65</ArmorRating_Sharp>
+			<ArmorRating_Blunt>1.05</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.75</ArmorRating_Heat>
 			<EquipDelay>1.2</EquipDelay>
 		</statBases>
 		<costList>
