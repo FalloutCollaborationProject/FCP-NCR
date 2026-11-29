@@ -525,9 +525,8 @@
         <defName>FCP_Apparel_NCR_Ranger_Hat_Patrol</defName>
         <label>NCR Patrol Ranger Hat</label>
         <description>A simple cowboy hat favoured by the desert rangers, especially those patrolling the Mojave. It’s useful for protecting the wearer against the relentless heat of the wasteland.</description>
-        <recipeMaker Inherit="False">
+        <recipeMaker>
             <researchPrerequisite>FCP_Research_NCR_Ranger_Corps</researchPrerequisite>
-            <unfinishedThingDef>UnfinishedApparel</unfinishedThingDef>
             <skillRequirements>
                 <Crafting>4</Crafting>
             </skillRequirements>
