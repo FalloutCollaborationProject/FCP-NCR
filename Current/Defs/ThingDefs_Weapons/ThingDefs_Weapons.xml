@@ -17,6 +17,7 @@
         </graphicData>
         <soundInteract>Interact_Rifle</soundInteract>
         <recipeMaker MayRequire="Rick.FCP.Wastelanders">
+            <workSkill>Crafting</workSkill>
             <researchPrerequisites>
                 <li>FCP_Research_NCR_Standard_Trooper_Corps</li>
                 <li>FCP_Research_Blueprint_ServiceRifle</li>
@@ -41,7 +42,7 @@
             <AccuracyLong>0.65</AccuracyLong>
             <RangedWeapon_Cooldown>1.70</RangedWeapon_Cooldown>
         </statBases>
-        <weaponTags>
+        <weaponTags Inherit="False">
             <li>FCP_NCR_Service_Rifle</li>
         </weaponTags>
         <costList>
@@ -103,6 +104,7 @@
         <uiIconScale>1.4</uiIconScale>
         <soundInteract>Interact_Revolver</soundInteract>
         <recipeMaker MayRequire="Rick.FCP.Wastelanders">
+            <workSkill>Crafting</workSkill>
             <researchPrerequisites>
                 <li>FCP_Research_NCR_Ranger_Elite_Corps</li>
                 <li>FCP_Research_Advanced_Gunsmithing</li>
@@ -129,7 +131,7 @@
             <AccuracyLong>0.75</AccuracyLong>
             <RangedWeapon_Cooldown>1.9</RangedWeapon_Cooldown>
         </statBases>
-        <weaponTags>
+        <weaponTags Inherit="False">
             <li>FCP_NCR_Ranger_Sequoia</li>
         </weaponTags>
         <costList>
@@ -192,6 +194,7 @@
             <li>RangedHeavy</li>
         </weaponClasses>
         <recipeMaker MayRequire="Rick.FCP.Wastelanders">
+            <workSkill>Crafting</workSkill>
             <researchPrerequisites>
                 <li>FCP_Research_Advanced_Gunsmithing</li>
                 <li>FCP_Research_NCR_Ranger_Corps</li>
@@ -217,7 +220,7 @@
             <AccuracyLong>0.90</AccuracyLong>
             <RangedWeapon_Cooldown>2.3</RangedWeapon_Cooldown>
         </statBases>
-        <weaponTags>
+        <weaponTags Inherit="False">
             <li>FCP_NCR_Hunting_Rifle</li>
         </weaponTags>
         <costList>

@@ -24,8 +24,7 @@
         <weaponTags>
             <li MayRequire="Rick.FCP.BallisticWeapons">FCP_Pistol</li>
             <li MayRequire="Rick.FCP.BallisticWeapons">FCP_Revolver</li>
-            <li MayRequire="Rick.FCP.BallisticWeapons">FCP_Pipe_Pistol</li>
-            <li MayRequire="Rick.FCP.BallisticWeapons">FCP_Pipe_Revolver</li>
+            <li MayRequire="Rick.FCP.BallisticWeapons">FCP_Pipe_Weapons</li>
         </weaponTags>
         <techHediffsMoney>50~50</techHediffsMoney>
         <techHediffsTags>
@@ -119,8 +118,7 @@
         </apparelRequired>
         <weaponTags>
             <li>GrenadeDestructive</li>
-            <li>GrenadeFrag</li>
-            <li>GrenadeMolotov</li>
+            <li>GrenadeFlame</li>
         </weaponTags>
         <techHediffsMoney>50~50</techHediffsMoney>
         <techHediffsTags>

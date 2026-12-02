@@ -3,6 +3,7 @@
 
     <QuestScriptDef>
         <defName>FCP_Quest_NCR_NCRCF_Recapture</defName>
+        <label>NCRCF recapture</label>
         <rootSelectionWeight>1.0</rootSelectionWeight>
         <rootMinPoints>300</rootMinPoints>
         <defaultChallengeRating>1</defaultChallengeRating>

@@ -14,6 +14,7 @@
 		<label>NCR Engineer Jumpsuit</label>
 		<description>A khaki jumpsuit with many pockets and pouches attached. It�s commonly worn by engineers and other technical personnel associated with the NCR. It�s useful for carrying around a few spare tools but provides little protection in a firefight.</description>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<researchPrerequisite>FCP_Research_NCR_Civilian_Outfitters</researchPrerequisite>
 			<skillRequirements>
 				<Crafting>4</Crafting>
@@ -82,6 +83,7 @@
 		<description>A stylish dress often worn by the ambassadors of the New California Republic. While it provides little to no actual
             protection, it boosts its wearer's confidence during negotiation.</description>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<researchPrerequisite>FCP_Research_NCR_Civilian_Outfitters</researchPrerequisite>
 			<skillRequirements>
 				<Crafting>4</Crafting>
@@ -146,6 +148,7 @@
 		<label>NCR Ambassador's Suit</label>
 		<description>A stylish suit often worn by the ambassadors of the New California Republic. While it provides little to no actual protection, it boosts its wearer's confidence during negotiation.</description>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<researchPrerequisite>FCP_Research_NCR_Civilian_Outfitters</researchPrerequisite>
 			<skillRequirements>
 				<Crafting>4</Crafting>
@@ -211,6 +214,7 @@
 		<label>NCR President Suit</label>
 		<description>A stylish suit often worn by the president of the New California Republic and similar high-ranking government officials. While it provides little to no actual protection, it gives its wearer an air of authority.</description>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<researchPrerequisite>FCP_Research_NCR_Presidential_Suite</researchPrerequisite>
 			<skillRequirements>
 				<Crafting>4</Crafting>
@@ -259,10 +263,6 @@
 				<rarity>Unique</rarity>
 			</li>
 		</comps>
-		<modExtensions>
-			<li Class="FCP.Core.UniqueThingExtension">
-			</li>
-		</modExtensions>
 		<tradeTags>
 			<li>FCP_Trade_Tag_NCR_Apparel</li>
 		</tradeTags>
@@ -277,6 +277,7 @@
 		<description>This light piece of clothing consists of the standard khaki field jacket and breeches but lacks the armored breastplate other NCR armors sport. As such it is lighter but offers only inferior protection.</description>
 		<label>NCR Trooper Fatigues</label>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<researchPrerequisite>FCP_Research_NCR_Standard_Trooper_Corps</researchPrerequisite>
 			<skillRequirements>
 				<Crafting>4</Crafting>
@@ -332,6 +333,7 @@
 		<description>A uniform labelling the wearer as a member of the NCR military police. It�s quite similar to other NCR uniforms but radiates the authority of the military police.</description>
 		<label>NCR MP Uniform</label>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<researchPrerequisite>FCP_Research_NCR_Trooper_Variations</researchPrerequisite>
 			<skillRequirements>
 				<Crafting>2</Crafting>
@@ -390,6 +392,7 @@
 		<label>NCR General Uniform</label>
 		<description>A uniform reserved for the highest-ranking officers of the republic�s army, the generals. It�s heavily decorated with motifs commonly associated with the NCR, such as the two-headed bear. It doesn�t offer much protection, however, since the generals of the army rarely serve on the frontlines.</description>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<researchPrerequisite>FCP_Research_NCR_Civilian_Outfitters</researchPrerequisite>
 			<skillRequirements>
 				<Crafting>4</Crafting>
@@ -449,6 +452,7 @@
 
 	<ThingDef ParentName="FCP_Apparel_Makeable_Base" Name="FCP_NCR_Ranger_Outfit" Abstract="True">
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<researchPrerequisite>FCP_Research_NCR_Civilian_Outfitters</researchPrerequisite>
 			<skillRequirements>
 				<Crafting>4</Crafting>
@@ -651,6 +655,7 @@
 		<description>A simple blue shirt with pants issued to the inmates of the NCRCF. These are simple clothes cheaply mass-produced in the NCR. As such they offer little to no protection in a fight but isolate quite well against the heat, since the NCR likes to use the inmates as roadworkers.</description>
 		<label>NCRCF Inmate Uniform</label>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<researchPrerequisite>FCP_Research_NCR_Civilian_Outfitters</researchPrerequisite>
 			<skillRequirements>
 				<Crafting>4</Crafting>
@@ -708,6 +713,7 @@
 		<description>A simple overshirt worn by inmates of the NCRCF. It�s meant to identify the inmates as such and doesn�t offer much protection against any kind of threat. Despite this, the Powder Gangers still wear these, probably because of the lack of alternative garments.</description>
 		<label>NCRCF Over Shirt</label>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<researchPrerequisite>FCP_Research_NCR_Civilian_Outfitters</researchPrerequisite>
 			<skillRequirements>
 				<Crafting>4</Crafting>
@@ -763,6 +769,7 @@
 		<description>A simple outfit commonly worn by Powder Gangers in the Mojave heat - consisting of shorts, boots, and a makeshift bandolier. The minimalist design offers excellent heat resistance but provides almost no protection in combat.</description>
 		<label>Powder Ganger Simple Outfit</label>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<researchPrerequisite>FCP_Research_NCR_Civilian_Outfitters</researchPrerequisite>
 			<skillRequirements>
 				<Crafting>3</Crafting>
@@ -816,6 +823,7 @@
 		<description>The standard armor for the rank and file of the NCR military forces. It�s composed of a khaki field jacket and breeches, an armored breastplate and brown combat boots. It protects its wearer well but is heavy.</description>
 		<label>NCR Trooper Armor</label>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<researchPrerequisite>FCP_Research_NCR_Standard_Trooper_Corps</researchPrerequisite>
 			<skillRequirements>
 				<Crafting>4</Crafting>
@@ -873,6 +881,7 @@
 		<description>This armor is essentially the regular NCR armed forces uniform composed of a khaki field jacket and breeches, an armored breastplate and brown combat boots, but features a bandoleer for carrying additional ammunition and other military equipment.</description>
 		<label>NCR Trooper Bandoleer Armor</label>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<researchPrerequisite>FCP_Research_NCR_Trooper_Variations</researchPrerequisite>
 			<skillRequirements>
 				<Crafting>4</Crafting>
@@ -935,6 +944,7 @@
 		<description>A vest often worn by NCR troopers. It�s composed of a reinforced chestplate and armoured pauldrons. While it offers quite a bit of additional protection, it only covers the torso and shoulders, leaving the lower body parts and the head unprotected.</description>
 		<label>NCR Trooper Vest</label>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<researchPrerequisite>FCP_Research_NCR_Standard_Trooper_Corps</researchPrerequisite>
 			<skillRequirements>
 				<Crafting>4</Crafting>
@@ -987,6 +997,7 @@
 		<description>This suit of armor is often worn by the sergeants and corporals of the NCR military. In addition to the standard khaki field jacket and breeches, as well as an armored breastplate, this armor also features a camouflaged cloth wrapped around the shoulder. It offers decent protection but is quite heavy.</description>
 		<label>NCR Trooper Mantle Armor</label>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<researchPrerequisite>FCP_Research_NCR_Trooper_Variations</researchPrerequisite>
 			<skillRequirements>
 				<Crafting>4</Crafting>
@@ -1046,6 +1057,7 @@
 		<description>An armor usually worn by the NCR�s sniper squads and recon teams. It�s very similar looking to other NCR armor, but is darker for camouflage purposes. It provides good protection but, like most NCR armors, is quite heavy.</description>
 		<label>NCR Recon Assault Armor</label>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<researchPrerequisite>FCP_Research_NCR_Special_Forces</researchPrerequisite>
 			<skillRequirements>
 				<Crafting>5</Crafting>
@@ -1170,6 +1182,7 @@
 		<description>A suit of brownish combat armor, hand-manufactured in the NCR and most often worn by the NCR Rangers. As it is combat armor, it�s sturdy and protects very well against damage, but weighs quite a lot.</description>
 		<label>NCR Ranger Patrol Armor</label>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<researchPrerequisite>FCP_Research_NCR_Ranger_Corps</researchPrerequisite>
 			<skillRequirements>
 				<Crafting>6</Crafting>
@@ -1277,6 +1290,7 @@
 		<label>NCRCF Guard Vest</label>
 		<description>A padded vest often worn by the guards of the NCRCF. While less protective than full-blown armour, it guards its wearer quite well against small firearms.</description>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<researchPrerequisite>FCP_Research_NCR_Trooper_Variations</researchPrerequisite>
 			<skillRequirements>
 				<Crafting>4</Crafting>

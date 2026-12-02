@@ -3,6 +3,7 @@
 
     <QuestScriptDef MayRequire="Rick.FCP.Legion">
         <defName>FCP_Quest_NCR_Ear_Bounty</defName>
+        <label>ear bounty</label>
         <rootSelectionWeight>0.5</rootSelectionWeight>
         <rootMinPoints>15</rootMinPoints>
         <defaultChallengeRating>1</defaultChallengeRating>

@@ -121,7 +121,7 @@
         </apparelTags>
         <weaponTags>
             <li MayRequire="Rick.FCP.BallisticWeapons">FCP_Revolver</li>
-            <li MayRequire="Rick.FCP.BallisticWeapons">FCP_Service_Rifle</li>
+            <li MayRequire="Rick.FCP.BallisticWeapons">FCP_NCR_Service_Rifle</li>
         </weaponTags>
         <backstoryFiltersOverride>
             <li>
@@ -204,7 +204,7 @@
             <li>FCP_NCRCF_Inmate</li>
         </apparelTags>
         <weaponTags>
-            <li MayRequire="Rick.FCP.BallisticWeapons">FCP_Pipe_Pistol</li>
+            <li MayRequire="Rick.FCP.BallisticWeapons">FCP_Pipe_Weapons</li>
         </weaponTags>
         <backstoryFiltersOverride>
             <li>
@@ -377,7 +377,7 @@
         </apparelRequired>
         <weaponTags>
             <li MayRequire="Rick.FCP.BallisticWeapons">FCP_9mm_Pistol</li>
-            <li MayRequire="Rick.FCP.BallisticWeapons">FCP_Pipe_Rifle</li>
+            <li MayRequire="Rick.FCP.BallisticWeapons">FCP_Pipe_Weapons</li>
             <li>FCP_NCR_Service_Rifle</li>
         </weaponTags>
         <backstoryFiltersOverride>
@@ -463,7 +463,7 @@
         </apparelRequired>
         <weaponTags>
             <li MayRequire="Rick.FCP.BallisticWeapons">FCP_Caravan_Shotgun</li>
-            <li MayRequire="Rick.FCP.MeleeWeapons">FCP_Melee_Rebar_Club</li>
+            <li MayRequire="Rick.FCP.MeleeWeapons">FCP_Melee_Makeshift</li>
         </weaponTags>
         <backstoryFiltersOverride>
             <li>

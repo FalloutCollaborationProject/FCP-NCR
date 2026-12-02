@@ -3,6 +3,7 @@
 
     <QuestScriptDef MayRequire="Rick.FCP.Legion">
         <defName>FCP_Quest_NCR_First_Recon_Strike</defName>
+        <label>First Recon strike</label>
         <rootSelectionWeight>0.6</rootSelectionWeight>
         <rootMinPoints>350</rootMinPoints>
         <defaultChallengeRating>3</defaultChallengeRating>

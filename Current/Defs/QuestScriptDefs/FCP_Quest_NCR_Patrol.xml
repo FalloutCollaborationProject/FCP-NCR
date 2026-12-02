@@ -3,6 +3,7 @@
 
     <QuestScriptDef>
         <defName>FCP_Quest_NCR_Patrol</defName>
+        <label>NCR patrol</label>
         <rootSelectionWeight>1.0</rootSelectionWeight>
         <rootMinPoints>25</rootMinPoints>
         <defaultChallengeRating>1</defaultChallengeRating>

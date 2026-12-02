@@ -3,6 +3,7 @@
 
     <QuestScriptDef>
         <defName>FCP_Quest_NCR_Deserter_Elimination</defName>
+        <label>deserter elimination</label>
         <rootSelectionWeight>1.0</rootSelectionWeight>
         <rootMinPoints>300</rootMinPoints>
         <defaultChallengeRating>1</defaultChallengeRating>

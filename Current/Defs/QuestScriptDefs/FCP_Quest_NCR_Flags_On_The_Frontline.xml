@@ -3,6 +3,7 @@
 
     <QuestScriptDef MayRequire="Rick.FCP.Legion">
         <defName>FCP_Quest_NCR_Flags_On_The_Frontline</defName>
+        <label>flags on the frontline</label>
         <rootSelectionWeight>0.7</rootSelectionWeight>
         <rootMinPoints>80</rootMinPoints>
         <defaultChallengeRating>1</defaultChallengeRating>

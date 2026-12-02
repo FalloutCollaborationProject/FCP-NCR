@@ -3,6 +3,7 @@
 
     <QuestScriptDef>
         <defName>FCP_Quest_NCR_Debt_Collector</defName>
+        <label>debt collector</label>
         <rootSelectionWeight>1.0</rootSelectionWeight>
         <rootMinPoints>30</rootMinPoints>
         <defaultChallengeRating>1</defaultChallengeRating>

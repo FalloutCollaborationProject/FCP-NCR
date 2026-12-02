@@ -3,6 +3,7 @@
 
     <QuestScriptDef>
         <defName>FCP_Quest_NCR_Talent_Pool</defName>
+        <label>talent pool</label>
         <rootSelectionWeight>0.5</rootSelectionWeight>
         <rootMinPoints>20</rootMinPoints>
         <defaultChallengeRating>1</defaultChallengeRating>

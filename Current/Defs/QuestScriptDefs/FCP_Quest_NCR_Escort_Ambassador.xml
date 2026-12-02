@@ -3,6 +3,7 @@
 
     <QuestScriptDef>
         <defName>FCP_Quest_NCR_Escort_Ambassador</defName>
+        <label>escort the ambassador</label>
         <rootSelectionWeight>1.0</rootSelectionWeight>
         <rootMinPoints>30</rootMinPoints>
         <defaultChallengeRating>1</defaultChallengeRating>

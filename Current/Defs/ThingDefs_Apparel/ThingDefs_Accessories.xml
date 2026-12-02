@@ -14,6 +14,7 @@
         <description>A bandoleer often worn by NCR troopers. It's used to store ammunition as well as personal trinkets or talismans.</description>
         <label>Trooper Bandoleer</label>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Research_NCR_Trooper_Variations</researchPrerequisite>
             <skillRequirements>
                 <Crafting>2</Crafting>
@@ -67,6 +68,7 @@
         <description>A simple mantle made from heavy fabrics. NCR officers often strap these to their shoulder. It doesn't offer much protection but insulates fairly well.</description>
         <label>Trooper Mantle</label>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Research_NCR_Trooper_Variations</researchPrerequisite>
             <skillRequirements>
                 <Crafting>2</Crafting>

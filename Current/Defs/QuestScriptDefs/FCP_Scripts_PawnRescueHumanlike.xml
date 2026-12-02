@@ -11,6 +11,7 @@
 
     <QuestScriptDef>
         <defName>FCP_Quest_NCR_Pawn_Rescue_Humanlike_Citizen</defName>
+        <label>rescue an NCR citizen</label>
         <rootSelectionWeight>1.0</rootSelectionWeight>
         <rootMinPoints>50</rootMinPoints>
         <defaultChallengeRating>1</defaultChallengeRating>
@@ -160,6 +161,7 @@
 
     <QuestScriptDef>
         <defName>FCP_Quest_NCR_Pawn_Rescue_Humanlike_Soldier</defName>
+        <label>rescue an NCR soldier</label>
         <rootSelectionWeight>1.0</rootSelectionWeight>
         <rootMinPoints>50</rootMinPoints>
         <defaultChallengeRating>1</defaultChallengeRating>

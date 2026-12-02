@@ -87,6 +87,7 @@
         <weaponTags>
             <li MayRequire="Rick.FCP.BallisticWeapons">FCP_9mm_Pistol</li>
         </weaponTags>
+        <requiredWorkTags Inherit="False" />
         <backstoryFiltersOverride>
             <li>
                 <categoriesChildhood>
@@ -111,7 +112,7 @@
             <li>FCP_NCR_General</li>
         </apparelTags>
         <weaponTags>
-            <li MayRequire="Rick.FCP.BallisticWeapons">FCP_Ranger_Sequoia</li>
+            <li MayRequire="Rick.FCP.BallisticWeapons">FCP_NCR_Ranger_Sequoia</li>
         </weaponTags>
         <backstoryFiltersOverride>
             <li>
@@ -673,7 +674,7 @@
             <li>FCP_Apparel_NCR_Ranger_Hat_Patrol</li>
         </apparelRequired>
         <weaponTags>
-            <li>FCP_NCR_La_Lounge_Carbine</li>
+            <li>FCP_NCR_Service_Rifle</li>
         </weaponTags>
         <backstoryFiltersOverride>
             <li>
@@ -1025,6 +1026,7 @@
         <weaponTags>
             <li MayRequire="Rick.FCP.BallisticWeapons">FCP_10mm_Pistol</li>
         </weaponTags>
+        <requiredWorkTags Inherit="False" />
         <backstoryFiltersOverride>
             <li>
                 <categoriesChildhood>
@@ -1077,7 +1079,7 @@
         </apparelRequired>
         <apparelMoney>0</apparelMoney>
         <weaponMoney>0</weaponMoney>
-        <requiredWorkTags/>
+        <requiredWorkTags Inherit="False" />
         <backstoryFiltersOverride>
             <li>
                 <categoriesChildhood>
@@ -1101,7 +1103,7 @@
         </apparelRequired>
         <apparelMoney>0</apparelMoney>
         <weaponMoney>0</weaponMoney>
-        <requiredWorkTags/>
+        <requiredWorkTags Inherit="False" />
         <backstoryFiltersOverride>
             <li>
                 <categoriesChildhood>
