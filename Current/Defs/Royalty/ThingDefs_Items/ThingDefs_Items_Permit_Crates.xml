@@ -230,7 +230,7 @@
                         <thingDef>FCP_Gun_Ranger_Sequoia</thingDef>
                         <countRange>1~3</countRange>
                     </li>
-                    <li>
+                    <li MayRequire="Rick.FCP.BallisticWeapons">
                         <thingDef>FCP_Gun_Anti_Material_Rifle</thingDef>
                         <countRange>0~1</countRange>
                     </li>
