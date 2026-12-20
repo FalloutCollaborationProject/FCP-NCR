@@ -148,7 +148,7 @@
                 <stuff>WoodLog</stuff>
                 <quality>Normal</quality>
             </Stool>
-            <Building_OutfitStand>
+            <Building_OutfitStand MayRequire="Ludeon.RimWorld.Odyssey">
                 <position>(5, 0, 27)</position>
                 <relativeRotation>Opposite</relativeRotation>
                 <stuff>WoodLog</stuff>
