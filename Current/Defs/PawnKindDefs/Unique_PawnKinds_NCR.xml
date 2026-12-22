@@ -458,7 +458,7 @@
         <backstoryFiltersOverride>
             <li>
                 <categoriesChildhood>
-                    <li MayRequire="Rick.FCP.Minutemen">FCP_Character_Backstory_Hayes_Child</li>
+                    <li>FCP_Character_Backstory_Hayes_Child</li>
                 </categoriesChildhood>
                 <categoriesAdulthood>
                     <li>FCP_Backstory_NCR_Lieutenant_Hayes</li>
